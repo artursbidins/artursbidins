@@ -42,8 +42,9 @@ Three specifics, because they are the parts that were actually hard:
   small model, writes nine sections with a larger one, renders a PDF and emails
   it. A recent run: 67 items, 9 incidents, and nobody pressed anything.
 - An outbound agent that cold calls in English and switches to Swahili when the
-  prospect does. Finding a voice that sounded East African meant auditioning
-  every speech provider on the market. Most have no African voices at all.
+  prospect does. The voices labelled Kenyan English did not sound Kenyan to the
+  people being called, so finding one that did meant auditioning every speech
+  provider on the market.
 
 ## Tools
 
